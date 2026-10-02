@@ -10,9 +10,15 @@
 
 <!--TOC-->
 
+______________________________________________________________________
+
+**Table of Contents**
+
 - [Table of content](#table-of-content)
 - [CronJobs](#cronjobs)
 - [Installation process](#installation-process)
+
+______________________________________________________________________
 
 <!--TOC-->
 

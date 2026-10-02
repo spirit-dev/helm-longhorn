@@ -2,10 +2,6 @@ longhornContext:
   cifs_credentials:
     password: ""
     username: ""
-  registry:
-    url:
-    username:
-    password:
   cron_job:
     priorityClassName: "longhorn-critical"
     schedules:
